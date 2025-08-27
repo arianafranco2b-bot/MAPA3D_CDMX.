@@ -1,0 +1,239 @@
+{
+  "KEYFRAMES": {
+    "camera": {
+      "groups": []
+    },
+    "enabled": false,
+    "layers": {
+      "Alcaldias_CDMX_7c73759c_1dfc_443c_be6c_b27f5a50a9b0": {
+        "enabled": true,
+        "groups": []
+      },
+      "CurvasMaestras_100m_0ce485dd_d054_4989_89e1_de68e95a1bc6": {
+        "enabled": true,
+        "groups": []
+      },
+      "CurvasMaestras_100m_314fe953_2fde_4574_b802_db4c251b0a95": {
+        "enabled": true,
+        "groups": []
+      },
+      "CurvasOrdinarias_20m_158d3c98_f196_4193_8163_d0aa872c9499": {
+        "enabled": true,
+        "groups": []
+      },
+      "DEM_CDMX_d81e1c22_74af_4c8d_b3e4_16848c9aae35": {
+        "enabled": true,
+        "groups": []
+      },
+      "DEM_CDMX_hill_0137694a_cffa_4f26_9b7c_014001d6c56d": {
+        "enabled": true,
+        "groups": []
+      },
+      "Elevaciones_CDMX_6c904300_d8f5_423f_902f_d900a5e87037": {
+        "enabled": true,
+        "groups": []
+      },
+      "Estatal_CDMX_021b5620_8798_4475_937a_f274d925c60d": {
+        "enabled": true,
+        "groups": []
+      },
+      "Lago1519_CDMX_68b8326a_49f3_42ca_a619_c220d1927e88": {
+        "enabled": true,
+        "groups": []
+      },
+      "RedHidro_CDMX_a9df7ba3_d1e8_4203_9116_0551593021d3": {
+        "enabled": true,
+        "groups": []
+      },
+      "TiposVegetacion_CDMX_02017552_ca2e_40e4_97ed_a834eca3a28b": {
+        "enabled": true,
+        "groups": []
+      },
+      "fp:3959e2a5": {
+        "enabled": true,
+        "groups": []
+      }
+    },
+    "repeat": false,
+    "startOnLoad": false
+  },
+  "LAYERS": [
+    {
+      "geomType": 2,
+      "layerId": "CurvasMaestras_100m_314fe953_2fde_4574_b802_db4c251b0a95",
+      "name": "CurvasMaestras_100m",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 3,
+      "layerId": "Lago1519_CDMX_68b8326a_49f3_42ca_a619_c220d1927e88",
+      "name": "Lago1519_CDMX",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 1,
+      "layerId": "Elevaciones_CDMX_6c904300_d8f5_423f_902f_d900a5e87037",
+      "name": "Elevaciones_CDMX",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 3,
+      "layerId": "Estatal_CDMX_021b5620_8798_4475_937a_f274d925c60d",
+      "name": "Estatal_CDMX",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 2,
+      "layerId": "CurvasMaestras_100m_0ce485dd_d054_4989_89e1_de68e95a1bc6",
+      "name": "CurvasMaestras_100m",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 2,
+      "layerId": "CurvasOrdinarias_20m_158d3c98_f196_4193_8163_d0aa872c9499",
+      "name": "CurvasOrdinarias_20m",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 2,
+      "layerId": "RedHidro_CDMX_a9df7ba3_d1e8_4203_9116_0551593021d3",
+      "name": "RedHidro_CDMX",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 3,
+      "layerId": "Alcaldias_CDMX_7c73759c_1dfc_443c_be6c_b27f5a50a9b0",
+      "name": "Alcaldias_CDMX",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "DEM_CDMX_d81e1c22_74af_4c8d_b3e4_16848c9aae35",
+      "name": "DEM_CDMX",
+      "properties": {
+        "checkBox_Clickable": true,
+        "checkBox_Clip": false,
+        "checkBox_Frame": false,
+        "checkBox_Sides": false,
+        "checkBox_Tiles": false,
+        "checkBox_Visible": true,
+        "checkBox_Wireframe": false,
+        "colorButton_Edge": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "colorButton_Side": [
+          204,
+          187,
+          170,
+          255
+        ],
+        "colorButton_Wireframe": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "comboBox_ClipLayer": "Lago1519_CDMX_68b8326a_49f3_42ca_a619_c220d1927e88",
+        "horizontalSlider_DEMSize": 6,
+        "lineEdit_Bottom": "0",
+        "lineEdit_Name": "",
+        "materials": [
+          {
+            "id": "33a37a2f",
+            "name": "map (canvas)",
+            "properties": {
+              "checkBox_Shading": true,
+              "checkBox_TransparentBackground": false,
+              "comboBox_TextureSize": "1024",
+              "radioButton_PNG": true,
+              "spinBox_Opacity": 100
+            },
+            "type": 0
+          }
+        ],
+        "mtlId": "33a37a2f",
+        "spinBox_Roughening": 1,
+        "spinBox_Size": 3
+      },
+      "visible": true
+    },
+    {
+      "geomType": 3,
+      "layerId": "TiposVegetacion_CDMX_02017552_ca2e_40e4_97ed_a834eca3a28b",
+      "name": "TiposVegetacion_CDMX",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "DEM_CDMX_hill_0137694a_cffa_4f26_9b7c_014001d6c56d",
+      "name": "DEM_CDMX_hill",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "fp:3959e2a5",
+      "name": "Flat Plane",
+      "properties": {},
+      "visible": false
+    }
+  ],
+  "OPT": {
+    "localMode": true,
+    "viewpoint": {
+      "lookAt": {
+        "x": 499722.0572716597,
+        "y": 2131698.751093371,
+        "z": 0.0
+      },
+      "pos": {
+        "x": 479414.35261818126,
+        "y": 2093995.378085746,
+        "z": 26194.150811231153
+      }
+    }
+  },
+  "OutputFilename": "C:/Diseno_MapaWeb\\index.html",
+  "SCENE": {
+    "checkBox_FixAspectRatio": true,
+    "checkBox_Outline": false,
+    "colorButton_Color": [
+      0,
+      0,
+      0,
+      255
+    ],
+    "colorButton_Fog": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "comboBox_MaterialType": 0,
+    "comboBox_xyShift": true,
+    "groupBox_Fog": false,
+    "lineEdit_CenterX": "499722.0572716597",
+    "lineEdit_CenterY": "2131698.751093371",
+    "lineEdit_Height": "107393.85945127014",
+    "lineEdit_Rotation": "0",
+    "lineEdit_Width": "107393.85945127014",
+    "lineEdit_zFactor": "3",
+    "radioButton_Color": true,
+    "slider_Fog": 41
+  },
+  "Template": "3DViewer.html",
+  "Title": "Mapabase_Topo",
+  "Version": 20800
+}
